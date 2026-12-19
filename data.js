@@ -336,11 +336,15 @@ window.DATA = {
     "Type": "Architecture",
     "Status": "Ongoing",
     "images": [
+      { "date": "", "alt": "key",   "url": "images/6/042_EV_SELF-SERVICE-01.jpg"},
+      { "date": "", "alt": "key",   "url": "images/6/042_EV_SELF-SERVICE-02.jpg"},
+      { "date": "", "alt": "key",   "url": "images/6/042_EV_SELF-SERVICE-03.jpg"}
+      /*
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-01-N-1.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-02-N-1b.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-03-N-1.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-06-N-1.jpg"},
-      { "date": "", "alt": "key",   "url": "images/6/042_CI_C-05-N-1.jpg"}
+      { "date": "", "alt": "key",   "url": "images/6/042_CI_C-05-N-1.jpg"}*/
     ]
   },
   {
