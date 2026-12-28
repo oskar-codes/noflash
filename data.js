@@ -146,6 +146,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-08_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-18",
+    "label": "Anne Imhof, SEX",
+    "Index": "800.18",
+    "Client": "",
+    "Location": "",
+    "Date": "2024",
+    "Initiators": "Skira, Castello di Rivoli",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-18_CP_01.jpg"}
+    ]
   }
   ]
 /*
