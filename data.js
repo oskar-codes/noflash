@@ -18,13 +18,10 @@ window.DATA = {
     "city": "Zurich",
     "coords": { "lat": 47.37, "lon": 8.54, "timezone": "Europe/Zurich" },
     "bio": [
-      "NO FLASH is a practice in the process of defining itself.",
-      "Our work spans architecture, hospitality, and creative direction.",
-      "Conceived as an evolving platform, NO FLASH operates between disciplines, bringing together different perspectives, references, and ways of working. Neither bound to a singular medium nor a fixed methodology, NO FLASH approaches each project as an opportunity to explore new territories and establish unexpected connections.",
-      "The practice is interested in the cultural life of spaces, the narratives embedded in objects, and the ways environments shape human experience. Moving between concept, research, and production, its work takes form through spaces, places, identities, and experiences. Each project contributes to an expanding body of work, where disciplines overlap, boundaries remain porous, and new ideas find their expression."
+      "NO FLASH is an online library and bookstore specialising in rare out-of-print publications spanning photography, art, music, essays, architecture, philosophy, novels and more."
       
     ],
-    "clients": ["Herzog & de Meuron", "Ehrl Bielicky", "TMIS", "Brandlhuber+", "gta exhibitions", "Liste Art Fair Basel", "Zeitung Magazine", "Kunsthalle Zurich"],
+    "clients": [],
     "contact": {
       "email": "info@noflash.com",
       "address": "Avløysholmen, 8408 Sandset, Norway",
@@ -33,6 +30,125 @@ window.DATA = {
     },
     "policies": { "label": "2026 NO FLASH"}
   },
+    "projects": [
+  {
+    "key": "$800-01",
+    "label": "Anne Imhof, Angst",
+    "Index": "800.01",
+    "Client": "",
+    "Location": "",
+    "Date": "2017",
+    "Initiators": "Kunsthalle Basel",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-01_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-02",
+    "label": "Cady Noland, The Clip-On Method",
+    "Index": "800.02",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-02_CP_01.jpg"},
+      { "date": "", "alt": "key",   "url": "images/7/800-02_CP_02.jpg"},
+      { "date": "", "alt": "key",   "url": "images/7/800-02_CP_03.jpg"},
+      { "date": "", "alt": "key",   "url": "images/7/800-02_CP_04.jpg"}
+    ]
+  },
+  {
+    "key": "$800-03",
+    "label": "Richard Prince, Inside World",
+    "Index": "800.03",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-03_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-04",
+    "label": "Richard Prince, The Catcher in the Rye",
+    "Index": "800.04",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-04_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-05",
+    "label": "Marcel Proust, L'Indifférent",
+    "Index": "800.05",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Novel",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-05_CP_01.jpg"},
+      { "date": "", "alt": "key",   "url": "images/7/800-05_CP_02.jpg"}
+    ]
+  },
+  {
+    "key": "$800-06",
+    "label": "Albert Camus, L'Etranger",
+    "Index": "800.06",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Novel",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-06_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-07",
+    "label": "Carl Andre, Poems",
+    "Index": "800.07",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "jrp Ringier",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-07_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-08",
+    "label": "Wade Guyton, 1er avril - 28 mai 2006",
+    "Index": "800.08",
+    "Client": "",
+    "Location": "",
+    "Date": "2006",
+    "Initiators": "La Salle de Bains",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-08_CP_01.jpg"}
+    ]
+  }
+  ]
+/*
     "projects": [
   {
     "key": "$1",
@@ -218,7 +334,7 @@ window.DATA = {
       { "date": "", "alt": "key",   "url": "images/6/034_CI_S-R-06.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/034_CI_S-R-07-1.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/034_CI_S-R-20.jpg"},
-    /*{ "date": "", "alt": "key",   "url": "images/6/034_CI_S-R-16.jpg"},*/
+    /*{ "date": "", "alt": "key",   "url": "images/6/034_CI_S-R-16.jpg"},*//*
       { "date": "", "alt": "key",   "url": "images/6/034_CI_S-R-12-1.jpg"}
     ]
   },
@@ -246,9 +362,9 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-11-B.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-01.jpg"},
-    /*{ "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-06.jpg"},*/
+    /*{ "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-06.jpg"},*//*
       { "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-08.jpg"},
-    /*{ "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-03.jpg"},*/
+    /*{ "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-03.jpg"},*//*
       { "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-05.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/036_CI_S-R-04.jpg"}
     ]
@@ -286,7 +402,7 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/6/039_CI_FS-6.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/039_CI_FS-13.jpg"},
-  /*  { "date": "", "alt": "key",   "url": "images/6/039_CI_FS-10.jpg"},*/
+  /*  { "date": "", "alt": "key",   "url": "images/6/039_CI_FS-10.jpg"},*//*
       { "date": "", "alt": "key",   "url": "images/6/039_CI_FS-5.jpg"}
     ]
   },
@@ -303,10 +419,10 @@ window.DATA = {
     "images": [
     /*{ "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-09a.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-02g.jpg"},
-      { "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-09e.jpg"},*/
+      { "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-09e.jpg"},*//*
       { "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-06-2a.jpg"},
     /*{ "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-01f.jpg"},
-      { "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-02b.jpg"}*/
+      { "date": "", "alt": "key",   "url": "images/6/040_CI_F-S-02b.jpg"}*//*
     ]
   },/*
   {
@@ -324,7 +440,7 @@ window.DATA = {
       { "date": "", "alt": "key",   "url": "images/6/041_CP_C-01-02.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/041_CP_S-02-02.jpg"}
     ]
-  },*/
+  },*//*
   {
     "key": "$42",
     "label": "Apartments in a Park",
@@ -344,7 +460,7 @@ window.DATA = {
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-02-N-1b.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-03-N-1.jpg"},
       { "date": "", "alt": "key",   "url": "images/6/042_CI_C-06-N-1.jpg"},
-      { "date": "", "alt": "key",   "url": "images/6/042_CI_C-05-N-1.jpg"}*/
+      { "date": "", "alt": "key",   "url": "images/6/042_CI_C-05-N-1.jpg"}*//*
     ]
   },
   {
@@ -384,7 +500,7 @@ window.DATA = {
       { "date": "MFT_CI_W-S-028.jpg", "alt": "MFT28",   "url": "https://works.arch.ethz.ch/assets/masterthesis/adam_caruso/architecture-beside-itself/_image/MFT_2506_WEB-SELECTION-28.jpg", "grid": true, "caption": "Air temperature, winter scenario"},
       { "date": "MFT_CI_W-S-006.jpg", "alt": "MFT6",   "url": "https://works.arch.ethz.ch/assets/masterthesis/adam_caruso/architecture-beside-itself/_image/MFT_2506_WEB-SELECTION-6.jpg", "grid": true, "caption": "Basement, repurposed for exhibitons"},
       { "date": "MFT_CI_W-S-004.jpg", "alt": "MFT4",   "url": "https://works.arch.ethz.ch/assets/masterthesis/adam_caruso/architecture-beside-itself/_image/MFT_2506_WEB-SELECTION-4.jpg", "grid": true}
-    ]*/
+    ]*//*
   },
   {
     "key": "$E27",
@@ -402,7 +518,7 @@ window.DATA = {
       { "date": "803-027_CI_I-C-01.jpg", "alt": "E27",   "url": "https://noflash.xyz/images/5/2452_027-SML-C-INT-02-1-V-01.jpg", "grid": true},
       { "date": "803-027_CI_I-C-03.jpg", "alt": "E27",   "url": "https://noflash.xyz/images/5/495407274_18001616660772987_1984892888359387740_n.jpg"},
       { "date": "803-027_CI_I-C-05.jpg", "alt": "E27",   "url": "https://noflash.xyz/images/5/495356769_18001616651772987_3030083462477671748_n.jpg"}
-    ]*/
+    ]*//*
   },
   {
     "key": "$E34",
@@ -416,7 +532,7 @@ window.DATA = {
     "Status": "In progress",
 /*    "images": [
       { "date": "803-034_CI_S-C-07.jpg", "alt": "E34",   "url": "https://noflash.xyz/images/5/2453_0-SML-C-E-01-3-V-07.jpg", "grid": true}
-    ]*/
+    ]*//*
   },
   {
     "key": "$E37",
@@ -525,7 +641,7 @@ window.DATA = {
   /*"images": [
       { "date": "810-06_CP_S-C-01.jpg", "alt": "",   "url": "https://noflash.xyz/images/5/572664697_18022340435772987_8435471728827288504_n.jpg"},
       { "date": "810-06_CP_S-C-02.jpg", "alt": "",   "url": "https://noflash.xyz/images/5/570205909_18022340426772987_3117029422904001531_n.jpg"}
-    ]*/
+    ]*//*
   },
   {
     "key": "$810-07",
@@ -686,5 +802,6 @@ window.DATA = {
     "Status": "Completed",
   }
   ]
+*/
 }
 ;
