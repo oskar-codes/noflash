@@ -269,7 +269,8 @@ function adapt(data) {
 
   /* ── Overlays: Info and List share one mechanism ─────────── */
   const panels = {
-    info: { el: $('.information-slide:not(.list-slide)'), grid: $('#information-grid'), trigger: $('#info-trigger') },
+    grid: { el: $('.grid-slide'),                          grid: $('#thumbs-grid'),      trigger: $('#grid-trigger') },
+    info: { el: $('.information-slide:not(.list-slide):not(.grid-slide)'), grid: $('#information-grid'), trigger: $('#info-trigger') },
     list: { el: $('.list-slide'),                          grid: $('#list-grid'),        trigger: $('#list-trigger') },
   };
   let openPanel = null;
@@ -295,8 +296,48 @@ function adapt(data) {
     outerEl.classList.toggle('infoed', !!name);    // blur + contrast on the slideshow
     body.classList.toggle('info-open', !!name);
   }
+  $('#grid-trigger').addEventListener('click', () => showPanel(openPanel === 'grid' ? null : 'grid'));
   $('#info-trigger').addEventListener('click', () => showPanel(openPanel === 'info' ? null : 'info'));
   $('#list-trigger').addEventListener('click', () => showPanel(openPanel === 'list' ? null : 'list'));
+
+  /* ── Type filter (Grid and List each keep their own choice) ── */
+  function typeFilter(types, onChange) {
+    const el = document.createElement('div');
+    el.className = 'type-filter';
+    el.innerHTML = ['', ...[...new Set(types.filter(Boolean))].sort()]
+      .map(t => `<button type="button" data-type="${t}" aria-pressed="${!t}">${t || 'All'}</button>`).join('');
+    el.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      $$('button', el).forEach(x => x.setAttribute('aria-pressed', x === b));
+      onChange(b.dataset.type);
+    });
+    return el;
+  }
+
+  /* ── Grid: the first image of every project, in slideshow order ── */
+  const thumbs = $('#thumbs-grid');
+  thumbs.innerHTML = P.map((pr, i) => {
+    const m = pr.media[0].items[0];
+    const src = m.src || ph(m.ratio || 1, i * 7);
+    const media = m.type === 'video'
+      ? `<video data-src="${src}" muted playsinline preload="metadata"></video>`
+      : `<img data-src="${src}" alt="" draggable="false">`;
+    return `<button type="button" class="thumb" data-idx="${i}">${media}<span>${pr.title}</span></button>`;
+  }).join('');
+  const typeOf = new Map((window.DATA.projects || window.DATA).map(e => [e.key, e.Type || '']));
+  const thumbEls = $$('.thumb', thumbs);
+  thumbs.prepend(typeFilter(P.map(p => typeOf.get(p.key)), type => {
+    thumbEls.forEach(b => { b.hidden = !!type && typeOf.get(P[+b.dataset.idx].key) !== type; });
+  }));
+  document.addEventListener('showpanel', () => {   // files load the first time the grid is opened
+    if (openPanel !== 'grid') return;
+    $$('[data-src]', thumbs).forEach(el => { el.src = el.dataset.src; el.removeAttribute('data-src'); });
+  });
+  thumbs.addEventListener('click', e => {          // image → close grid, go to that project
+    const b = e.target.closest('.thumb'); if (!b) return;
+    showPanel(null);
+    outer.slideTo(+b.dataset.idx);
+  });
 
   /* ── List table (columns: site.listColumns in data.js) ───── */
   const D = window.DATA;
@@ -306,6 +347,7 @@ function adapt(data) {
   const rows = (D.projects || D).filter(e => e.key && (e.listOnly || (e.images && e.images.length) || e.label)).map((e, n) => ({
     idx: P.findIndex(p => p.key === e.key),          // -1 = no slide (no images)
     rank: rank(e.key, n),
+    type: e.Type || '',
     vals: COLS.map(c => c === 'Label' ? (e.label || e.key.replace('$', '')) : (e[c] || '')),
   }));
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } };
@@ -315,8 +357,9 @@ function adapt(data) {
   defaultOrder();
   const thead = $('#vars-table thead'), tbody = $('#vars-table tbody');
   thead.innerHTML = '<tr>' + COLS.map((c, i) => `<th class="col-${c.toLowerCase()}" data-i="${i}">${c}</th>`).join('') + '</tr>';
+  let listType = '';
   function renderList() {
-    const list = [...rows];
+    const list = rows.filter(r => !listType || r.type === listType);
     if (sort.dir) list.sort((a, b) => {
       const x = a.vals[sort.col], y = b.vals[sort.col];
       if (!x) return 1; if (!y) return -1;
@@ -341,6 +384,7 @@ function adapt(data) {
     showPanel(null);
     outer.slideTo(+tr.dataset.idx);
   });
+  $('#list-grid').prepend(typeFilter(rows.map(r => r.type), type => { listType = type; renderList(); }));
   renderList();
 
   /* ── Hover thumbnail: first image of the hovered project follows the cursor ── */

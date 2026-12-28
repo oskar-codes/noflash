@@ -22,6 +22,7 @@
   </div>
 
   <div id="top-right">
+    <div id="grid-trigger"><span>Grid</span><span style="display:none">Close</span></div>
     <div id="list-trigger"><span>List</span><span style="display:none">Close</span></div>
     <div id="info-trigger"><span>Info</span><span style="display:none">Close</span></div>
   </div>
@@ -48,7 +49,7 @@
     <div id="information-grid">
       <div id="information-bio"></div>
       <div id="information-clients-wrap">
-        <p id="description-label">Clients + Collaborators</p>
+        <p id="description-label">About</p>
         <div id="information-clients"></div>
       </div>
       <div id="information-contact-wrap">
@@ -64,6 +65,11 @@
     <div id="list-grid">
       <table class="vars-table" id="vars-table"><thead></thead><tbody></tbody></table>
     </div>
+  </div>
+
+  <!-- GRID OVERLAY (one image per project) -->
+  <div class="information-slide grid-slide">
+    <div id="thumbs-grid"></div>
   </div>
 
   <!-- hint shown if the visitor hasn't scrolled -->
