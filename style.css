@@ -187,4 +187,8 @@ body.info-open #scroll-hint,body.desc-open #scroll-hint{opacity:0;pointer-events
 @media (max-width:820px){
   .vars-table th:not(.col-label),.vars-table td:not(.col-label){display:none}
   .vars-table .col-label{width:100%}
+  .vars-table{table-layout:fixed}
+  .vars-table td{white-space:normal;overflow-wrap:anywhere}
+  .list-slide{overflow-x:hidden;overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain}
+  #list-grid{box-sizing:border-box}
 }
