@@ -301,6 +301,20 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-27",
+    "label": "0334475540",
+    "Index": "800.27",
+    "Client": "",
+    "Location": "1994",
+    "Date": "",
+    "Initiators": "Kimie Hata",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-27_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-29",
     "label": "Chris Burden, 74-77",
     "Index": "800.29",
@@ -438,6 +452,20 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-37_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-40",
+    "label": "André Pieyre De Mandiargues, Le Désordre de la Mémoire",
+    "Index": "800.40",
+    "Client": "",
+    "Location": "",
+    "Date": "1975",
+    "Initiators": "Gallimard",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-40_CP_01.jpg"}
     ]
   }
   ]
