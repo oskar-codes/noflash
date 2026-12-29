@@ -262,6 +262,34 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-24",
+    "label": "Roland Barthes, Critique et Vérité",
+    "Index": "800.24",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-24_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-26",
+    "label": "Louise Bourgeois Jenny Holzer Helmut Lang",
+    "Index": "800.26",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Kunsthalle Wien",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-26_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-31",
     "label": "Cady Noland, Felix Gonzalez-Torres",
     "Index": "800.31",
