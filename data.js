@@ -245,6 +245,20 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-22",
+    "label": "Oscar Tuazon, I Can't See",
+    "Index": "800.22",
+    "Client": "",
+    "Location": "",
+    "Date": "2010",
+    "Initiators": "Kunsthalle Bern, Paraguay Press",
+    "Type": "Exhibtion Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-22_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-23",
     "label": "Jean Genet, Notre-Dame-des-Fleurs",
     "Index": "800.23",
@@ -284,6 +298,48 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-26_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-29",
+    "label": "Chris Burden, 74-77",
+    "Index": "800.29",
+    "Client": "",
+    "Location": "",
+    "Date": "2006",
+    "Initiators": "",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-29_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-30A",
+    "label": "Cy Twombly, Notes From A Tower",
+    "Index": "800.30A",
+    "Client": "",
+    "Location": "",
+    "Date": "1964",
+    "Initiators": "Galerie Friedrich Dahlem",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-30a_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-30B",
+    "label": "Cy Twombly, 6 Paintings 3 Sculptures",
+    "Index": "800.30B",
+    "Client": "",
+    "Location": "",
+    "Date": "2001",
+    "Initiators": "Thomas Ammann Fine Art",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-30b_CP_01.jpg"}
     ]
   },
   {
