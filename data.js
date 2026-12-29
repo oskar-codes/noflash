@@ -14,7 +14,7 @@ window.DATA = {
     "urlMode": "hash",
     "fit": "center",
     "order": ["$39", "$42", "$810-03", "$43", "$37", "$810-03", "$E37", "$31", "$40"], 
-    "listColumns": ["Label", "Index", "Location", "Date", "Initiators", "Type"],
+    "listColumns": ["Label", "Index", "Date", "Initiators", "Type"],
     "city": "Zurich",
     "coords": { "lat": 47.37, "lon": 8.54, "timezone": "Europe/Zurich" },
     "bio": ["NO FLASH"],
