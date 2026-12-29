@@ -1,4 +1,4 @@
-/* Same structure as data.json — edit freely. Loaded by a <script> tag so the site works from file:// with no server. */
+/* Same structure as data.json. Loaded by a <script> tag so the site works from file:// with no server. */
 window.DATA = {
   "nav": {
     "title": "NO FLASH",
