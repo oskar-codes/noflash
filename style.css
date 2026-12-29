@@ -130,7 +130,7 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
   .media-container.pair{flex-direction:column}   /* one under the other on phones */
   body{font-size:11px;line-height:12px}
     #project-info{left:auto;right:50%;transform:translateX(50%);max-width:calc(100% - 210px);overflow:hidden;text-align:center}
-  #project-title,#project-counter-container{white-space:nowrap}
+  #project-title{white-space:nowrap}
   #description-mobile-grid{position:fixed;bottom:var(--bottom);left:var(--left);display:grid;grid-template-columns:1fr;gap:16px;width:calc(100% - var(--left) - var(--right));align-items:end;z-index:100}
   #description-container,#counter{position:relative;bottom:auto;left:auto;right:auto;max-width:100%}
   #counter{position:absolute;right:0;bottom:0}
@@ -185,6 +185,6 @@ body.info-open #scroll-hint,body.desc-open #scroll-hint{opacity:0;pointer-events
 .vars-table tbody tr.nolink{pointer-events:none;cursor:default;color:var(--muted)}   /* not clickable, no hover */
 .vars-table .col-label{width:22%}
 @media (max-width:820px){
-  .vars-table .col-index,.vars-table .col-location,.vars-table .col-initiators{display:none}
-  .vars-table .col-label{width:55%}
+  .vars-table th:not(.col-label),.vars-table td:not(.col-label){display:none}
+  .vars-table .col-label{width:100%}
 }
