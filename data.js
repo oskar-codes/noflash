@@ -148,6 +148,20 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-10",
+    "label": "Wade Guyton, Das New York Atelier",
+    "Index": "800.10",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-10_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-17",
     "label": "Michael Asher, Writings",
     "Index": "800.17",
@@ -174,6 +188,62 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-18_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-19",
+    "label": "Arthur Jafa, Richard Prince, Don't Look Now",
+    "Index": "800.19",
+    "Client": "",
+    "Location": "",
+    "Date": "2026",
+    "Initiators": "Fondazione Prada Venezia",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-19_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-20",
+    "label": "Armature Globale",
+    "Index": "800.20",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Kaleidoscope",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-20_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-31",
+    "label": "Cady Noland, Felix Gonzalez-Torres",
+    "Index": "800.31",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-31_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-32",
+    "label": "Christopher Wool, Cats In Bag Bags In River",
+    "Index": "800.32",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-32_CP_01.jpg"}
     ]
   }
   ]
