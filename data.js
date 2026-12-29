@@ -59,7 +59,7 @@ window.DATA = {
                   "Structured as a nonlinear archive, the book combines extensive photographic documentation of Noland’s sculptures and installations with a wide-ranging selection of sociological, political, and historical texts alongside the artist’s own writings. This includes Noland’s 1989 essay titled “Towards a Metalanguage of Evil,” which holds particular resonance today.","
                   "The Clip-On Method presents a comprehensive visual record of Noland’s practice over the past four decades. It records her sustained analysis of the material and symbolic architecture of American culture while highlighting the recurring themes central to her practice with remarkable clarity: the mythology of American identity, systems of power and control, violence, celebrity, racism, media culture, and the psychological structures that underlie social behavior.",
                   "Excerpts from Gagosian Gallery."
-                  ]
+                  ],
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-02_CP_01.jpg"},
       { "date": "", "alt": "key",   "url": "images/7/800-02_CP_02.jpg"},
