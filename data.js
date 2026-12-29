@@ -311,7 +311,7 @@ window.DATA = {
     "Location": "",
     "Date": "",
     "Initiators": "",
-    "Type": "",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-32_CP_01.jpg"}
@@ -325,10 +325,52 @@ window.DATA = {
     "Location": "",
     "Date": "",
     "Initiators": "",
-    "Type": "",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-33_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-34",
+    "label": "Roland Barthes, Système de la Mode",
+    "Index": "800.34",
+    "Client": "",
+    "Location": "",
+    "Date": "1967",
+    "Initiators": "Editions du Seuil",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-34_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-35",
+    "label": "Roland Barthes, La Chambre Claire",
+    "Index": "800.35",
+    "Client": "",
+    "Location": "",
+    "Date": "1980",
+    "Initiators": "Editions du Seuil",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-35_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-36",
+    "label": "On Kawara, Au Jour le Jour",
+    "Index": "800.36",
+    "Client": "",
+    "Location": "",
+    "Date": "1979",
+    "Initiators": "Yvon Lambert",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-36_CP_01.jpg"}
     ]
   }
   ]
