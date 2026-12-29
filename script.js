@@ -186,7 +186,6 @@ function adapt(data) {
   function updateText() {
     const pr = P[outer.activeIndex];
     $('#project-title').textContent = pr.title;
-    $('#project-counter').textContent = `${pad(outer.activeIndex + 1)}/${pad(P.length)}`;
     $('#description-content').innerHTML = pr.desc || '';
     $('#description-rest-inner').innerHTML = pr.fullDesc || '';
     $('#close-desc').style.display = (pr.fullDesc || pr.paragraph) ? '' : 'none';
