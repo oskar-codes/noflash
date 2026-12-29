@@ -372,13 +372,13 @@ window.DATA = {
   },
   {
     "key": "$800-37",
-    "label": "Leftfield, Rythmn and Stealth",
+    "label": "Herzog & de Meuron, Natural History",
     "Index": "800.37",
     "Client": "",
     "Location": "",
     "Date": "1999",
-    "Initiators": "Leftfield, Nick Rapaccioli",
-    "Type": "Ephemera",
+    "Initiators": "Lars Mueller Publishers",
+    "Type": "Monograph",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-37_CP_01.jpg"}
