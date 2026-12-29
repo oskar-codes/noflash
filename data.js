@@ -252,7 +252,7 @@ window.DATA = {
     "Location": "",
     "Date": "2010",
     "Initiators": "Kunsthalle Bern, Paraguay Press",
-    "Type": "Exhibtion Catalogue",
+    "Type": "Exhibition Catalogue",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-22_CP_01.jpg"}
@@ -466,6 +466,48 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-40_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-41",
+    "label": "Antonin Artaud, Oeuvres complètes",
+    "Index": "800.41",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Gallimard",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-41_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-42",
+    "label": "Guy Debord, La société du spectacle",
+    "Index": "800.42",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Gallimard",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-42_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-43",
+    "label": "Gerhard Richter",
+    "Index": "800.43",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-43_CP_01.jpg"}
     ]
   }
   ]
