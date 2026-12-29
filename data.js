@@ -162,6 +162,20 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-14",
+    "label": "Actualité d'un Bilan",
+    "Index": "800.14",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-14_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-17",
     "label": "Michael Asher, Writings",
     "Index": "800.17",
@@ -216,6 +230,20 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-20_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-23",
+    "label": "Jean Genet, Notre-Dame-des-Fleurs",
+    "Index": "800.23",
+    "Client": "",
+    "Location": "",
+    "Date": "1942",
+    "Initiators": "L'Arbalète",
+    "Type": "Novel",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-23_CP_01.jpg"}
     ]
   },
   {
