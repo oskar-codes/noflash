@@ -245,6 +245,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-32_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-33",
+    "label": "Lewis Baltz, Rules Without Exceptions",
+    "Index": "800.33",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-33_CP_01.jpg"}
+    ]
   }
   ]
 /*
