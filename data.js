@@ -148,6 +148,21 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-17",
+    "label": "Michael Asher, Writings",
+    "Index": "800.17",
+    "Client": "",
+    "Location": "",
+    "Date": "1983",
+    "Initiators": "Nova Scotia College of Art and Design",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-17_CP_01.jpg"},
+      { "date": "", "alt": "key",   "url": "images/7/800-17_CP_02.jpg"}
+    ]
+  },
+  {
     "key": "$800-18",
     "label": "Anne Imhof, SEX",
     "Index": "800.18",
