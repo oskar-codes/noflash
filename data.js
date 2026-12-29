@@ -176,6 +176,21 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-16",
+    "label": "Richard Prince, Check Paintings",
+    "Index": "800.16",
+    "Client": "",
+    "Location": "",
+    "Date": "2005",
+    "Initiators": "Gagosian Gallery",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-16_CP_01.jpg"},
+      { "date": "", "alt": "key",   "url": "images/7/800-16_CP_02.jpg"}
+    ]
+  },
+  {
     "key": "$800-17",
     "label": "Michael Asher, Writings",
     "Index": "800.17",
