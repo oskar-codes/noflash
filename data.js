@@ -227,7 +227,7 @@ window.DATA = {
     "Location": "",
     "Date": "2026",
     "Initiators": "Fondazione Prada Venezia",
-    "Type": "",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-19_CP_01.jpg"}
@@ -241,7 +241,7 @@ window.DATA = {
     "Location": "",
     "Date": "",
     "Initiators": "Kaleidoscope",
-    "Type": "",
+    "Type": "Monograph",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-20_CP_01.jpg"}
