@@ -292,8 +292,8 @@ window.DATA = {
     "Index": "800.31",
     "Client": "",
     "Location": "",
-    "Date": "",
-    "Initiators": "",
+    "Date": "1991",
+    "Initiators": "Friedericianum Kassel",
     "Type": "",
     "Status": "",
     "images": [
@@ -368,6 +368,20 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-36_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-37",
+    "label": "Leftfield, Rythmn and Stealth",
+    "Index": "800.37",
+    "Client": "",
+    "Location": "",
+    "Date": "1999",
+    "Initiators": "Leftfield, Nick Rapaccioli",
+    "Type": "Ephemera",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-37_CP_01.jpg"}
     ]
   }
   ]
