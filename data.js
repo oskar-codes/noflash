@@ -17,11 +17,8 @@ window.DATA = {
     "listColumns": ["Label", "Index", "Location", "Date", "Initiators", "Type"],
     "city": "Zurich",
     "coords": { "lat": 47.37, "lon": 8.54, "timezone": "Europe/Zurich" },
-    "bio": [
-      "NO FLASH is an online library and bookstore specialising in rare out-of-print publications spanning photography, art, music, essays, architecture, philosophy, novels and more."
-      
-    ],
-    "clients": [],
+    "bio": ["NO FLASH"],
+    "clients": ["NO FLASH is a library and bookstore specialising in rare publications spanning photography, art, music, essays, architecture, philosophy, literature and more."],
     "contact": {
       "email": "info@noflash.com",
       "address": "Avløysholmen, 8408 Sandset, Norway",
@@ -98,7 +95,7 @@ window.DATA = {
     "Location": "",
     "Date": "1978",
     "Initiators": "",
-    "Type": "Novel",
+    "Type": "Literature",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-05_CP_01.jpg"},
@@ -113,7 +110,7 @@ window.DATA = {
     "Location": "",
     "Date": "1942",
     "Initiators": "",
-    "Type": "Novel",
+    "Type": "Literature",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-06_CP_01.jpg"}
@@ -255,7 +252,7 @@ window.DATA = {
     "Location": "",
     "Date": "1942",
     "Initiators": "L'Arbalète",
-    "Type": "Novel",
+    "Type": "Literature",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-23_CP_01.jpg"}
