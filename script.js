@@ -197,16 +197,16 @@ function adapt(data) {
 
   /* deep link from the list page: index.html?project=$key */
   /* ── One URL per project: /018 (path mode) or /#018 (hash mode, works anywhere) ── */
-  const BASE = (() => { const sc = $('script[src$="script.js"]'); return new URL(sc ? sc.src : location.href).pathname.replace(/[^/]*$/, ''); })();
+  const BASE = (() => { const sc = $('script[src*="script.js"]'); return new URL(sc ? sc.src : location.href).pathname.replace(/[^/]*$/, ''); })();
   const PATH_MODE = /^https?:$/.test(location.protocol) && S.urlMode !== 'hash';
   const slugFromURL = () => {
     let rest = '';
     if (PATH_MODE && location.pathname.startsWith(BASE)) rest = decodeURIComponent(location.pathname.slice(BASE.length)).replace(/\/+$/, '').replace(/^index\.html$/i, '');
     return (rest || decodeURIComponent(location.hash.slice(1))).toLowerCase();
   };
+  const urlFor = i => PATH_MODE ? BASE + encodeURIComponent(P[i].slug) : '#' + P[i].slug;
   const setURL = i => {
-    const url = PATH_MODE ? BASE + encodeURIComponent(P[i].slug) : '#' + P[i].slug;
-    try { history.replaceState(null, '', url); } catch (_) {}
+    try { history.replaceState(history.state, '', urlFor(i)); } catch (_) {}   // keep the Grid / List marker
     document.title = `${P[i].title} — ${S.name}`;
   };
   const goToURL = instant => {
@@ -217,7 +217,6 @@ function adapt(data) {
   const want = new URLSearchParams(location.search).get('project');            // legacy ?project=$key links
   const wantIdx = want ? P.findIndex(p => p.key === want) : -1;
   if (wantIdx > 0) { outer.slideTo(wantIdx, 0); updateText(); setURL(wantIdx); } else goToURL(true);
-  addEventListener('popstate', () => goToURL(false));
   addEventListener('hashchange', () => goToURL(false));
 
   /* project → project: heavy blur + contrast, text hides, then returns */
@@ -295,6 +294,20 @@ function adapt(data) {
     outerEl.classList.toggle('infoed', !!name);    // blur + contrast on the slideshow
     body.classList.toggle('info-open', !!name);
   }
+  /* Opening a project from Grid or List adds a history step, so Back returns to that overlay */
+  function openFromPanel(i) {
+    try {
+      history.replaceState({ panel: openPanel }, '', urlFor(outer.activeIndex));
+      history.pushState(null, '', urlFor(i));
+    } catch (_) {}
+    showPanel(null);
+    outer.slideTo(i);
+  }
+  addEventListener('popstate', e => {
+    const name = e.state && e.state.panel;
+    goToURL(!!name);                               // behind an overlay: switch without animation
+    showPanel(name || null);
+  });
   $('#grid-trigger').addEventListener('click', () => showPanel(openPanel === 'grid' ? null : 'grid'));
   $('#info-trigger').addEventListener('click', () => showPanel(openPanel === 'info' ? null : 'info'));
   $('#list-trigger').addEventListener('click', () => showPanel(openPanel === 'list' ? null : 'list'));
@@ -334,8 +347,7 @@ function adapt(data) {
   });
   thumbs.addEventListener('click', e => {          // image → close grid, go to that project
     const b = e.target.closest('.thumb'); if (!b) return;
-    showPanel(null);
-    outer.slideTo(+b.dataset.idx);
+    openFromPanel(+b.dataset.idx);
   });
 
   /* ── List table (columns: site.listColumns in data.js) ───── */
@@ -380,8 +392,7 @@ function adapt(data) {
   });
   tbody.addEventListener('click', e => {           // row → close list, go to that project
     const tr = e.target.closest('tr'); if (!tr || +tr.dataset.idx < 0) return;
-    showPanel(null);
-    outer.slideTo(+tr.dataset.idx);
+    openFromPanel(+tr.dataset.idx);
   });
   $('#list-grid').prepend(typeFilter(rows.map(r => r.type), type => { listType = type; renderList(); }));
   renderList();
