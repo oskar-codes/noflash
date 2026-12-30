@@ -25,7 +25,7 @@ window.DATA = {
       "addressUrl": "https://maps.app.goo.gl/ZoQX4r61Z6aRSqESA",
       "jobs": "jobs@noflash.com"
     },
-    "policies": { "label": "2026 NO FLASH"}
+    "policies": { "label": "---"}
   },
     "projects": [
   {
