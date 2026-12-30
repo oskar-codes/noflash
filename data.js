@@ -21,8 +21,8 @@ window.DATA = {
     "clients": ["NO FLASH is a library and bookstore specialising in rare publications spanning photography, art, music, essays, architecture, philosophy, literature and more."],
     "contact": {
       "email": "info@noflash.com",
-      "address": "Avløysholmen, 8408 Sandset, Norway",
-      "addressUrl": "https://maps.app.goo.gl/gj37XQMtXCTEVcuA6",
+      "address": "Zurich 8700",
+      "addressUrl": "https://maps.app.goo.gl/ZoQX4r61Z6aRSqESA",
       "jobs": "jobs@noflash.com"
     },
     "policies": { "label": "2026 NO FLASH"}
