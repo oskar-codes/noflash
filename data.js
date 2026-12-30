@@ -18,7 +18,7 @@ window.DATA = {
     "city": "Zurich",
     "coords": { "lat": 47.37, "lon": 8.54, "timezone": "Europe/Zurich" },
     "bio": ["NO FLASH"],
-    "clients": ["NO FLASH is a collection of rare publications spanning photography, art, music, essays, architecture, philosophy, literature and more."],
+    "clients": ["NO FLASH is a collection of rare publications spanning photography, art, music, essays, architecture, philosophy, Novel and more."],
     "contact": {
       "email": "info@noflash.com",
       "address": "Zurich 8700",
@@ -103,7 +103,7 @@ window.DATA = {
     "Location": "",
     "Date": "1978",
     "Initiators": "",
-    "Type": "Literature",
+    "Type": "Novel",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-05_CP_01.jpg"},
@@ -118,7 +118,7 @@ window.DATA = {
     "Location": "",
     "Date": "1942",
     "Initiators": "",
-    "Type": "Literature",
+    "Type": "Novel",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-06_CP_01.jpg"}
@@ -132,7 +132,7 @@ window.DATA = {
     "Location": "",
     "Date": "2014",
     "Initiators": "jrp Ringier",
-    "Type": "",
+    "Type": "Monograph",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-07_CP_01.jpg"}
@@ -146,7 +146,7 @@ window.DATA = {
     "Location": "",
     "Date": "2006",
     "Initiators": "La Salle de Bains",
-    "Type": "",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-08_CP_01.jpg"}
@@ -288,7 +288,7 @@ window.DATA = {
     "Location": "",
     "Date": "1942",
     "Initiators": "L'Arbalète",
-    "Type": "Literature",
+    "Type": "Novel",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-23_CP_01.jpg"}
@@ -330,7 +330,7 @@ window.DATA = {
     "Location": "1994",
     "Date": "",
     "Initiators": "Kimie Hata",
-    "Type": "",
+    "Type": "Ephemera",
     "Status": "",
     "paragraph": "Contributing artists inlcude: Andreas Gursky, Yann Kersale, Hidemi Ogata, Noritoshi Hirakawa, Damien Hirst, Dan Graham, Christian Marclay, Alexander McQueen, Rita Ackerman, Katsumi Omori, Wolfgang Tillmans, Deborah Brown, Koichi Yoshida, Issey Ogata, Hiroyuki Ochi, Tokuko Ushiota, Keisuke Oku, Takashi Honma, Maya Kobayashi, Fred Sathal, Shinya Tsukamoto, Nishiyama Minako, Marcus Cuff, Nathaniel Lieb, Cai Guo Qiang, Kazuo Ishikura, Hanayo Nakajima, Takahashi Jun, Mariko Mori, Hiroshi Shinomiya, Osamu Wataya, Toshio Saeki, Shimao Maho, Yuriko Chikuyama, Katsumi Omori, Akira Miyauchi, Rob Pruitt, Terry Richardson, Mark Dion, Mitsuhiko Imamori, Masato Seto, Tokihiro Sato, Fang Lijun, Yasuo Matsumoto, Kimie Hata", 
     "images": [
@@ -541,7 +541,7 @@ window.DATA = {
     "Location": "",
     "Date": "",
     "Initiators": "Gallimard",
-    "Type": "Literature",
+    "Type": "Novel",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-44_CP_01.jpg"}
@@ -553,7 +553,7 @@ window.DATA = {
     "Index": "800.50",
     "Client": "",
     "Location": "",
-    "Date": "",
+    "Date": "1970",
     "Initiators": "",
     "Type": "",
     "Status": "",
@@ -569,7 +569,7 @@ window.DATA = {
     "Location": "",
     "Date": "1920",
     "Initiators": "",
-    "Type": "",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-51_CP_01.jpg"}
