@@ -332,6 +332,7 @@ window.DATA = {
     "Initiators": "",
     "Type": "Artist Book",
     "Status": "",
+    "paragraph": "Contributing artists inlcude: Andreas Gursky, Yann Kersale, Hidemi Ogata, Noritoshi Hirakawa, Damien Hirst, Dan Graham, Christian Marclay, Alexander McQueen, Rita Ackerman, Katsumi Omori, Wolfgang Tillmans, Deborah Brown, Koichi Yoshida, Issey Ogata, Hiroyuki Ochi, Tokuko Ushiota, Keisuke Oku, Takashi Honma, Maya Kobayashi, Fred Sathal, Shinya Tsukamoto, Nishiyama Minako, Marcus Cuff, Nathaniel Lieb, Cai Guo Qiang, Kazuo Ishikura, Hanayo Nakajima, Takahashi Jun, Mariko Mori, Hiroshi Shinomiya, Osamu Wataya, Toshio Saeki, Shimao Maho, Yuriko Chikuyama, Katsumi Omori, Akira Miyauchi, Rob Pruitt, Terry Richardson, Mark Dion, Mitsuhiko Imamori, Masato Seto, Tokihiro Sato, Fang Lijun, Yasuo Matsumoto, Kimie Hata", 
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-29_CP_01.jpg"}
     ]
