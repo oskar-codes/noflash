@@ -567,7 +567,7 @@ window.DATA = {
     "Index": "800.51",
     "Client": "",
     "Location": "",
-    "Date": "",
+    "Date": "1920",
     "Initiators": "",
     "Type": "",
     "Status": "",
