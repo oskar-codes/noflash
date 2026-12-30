@@ -110,7 +110,8 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
 #information-policies a:hover{color:#fff}
 
 /* Grid overlay (shares .information-slide) ------------------------ */
-.grid-slide{align-items:start}
+.grid-slide{align-items:start;background:#000}
+.grid-slide.showi{backdrop-filter:none;-webkit-backdrop-filter:none}
 .grid-slide:not(.showi){visibility:hidden}
 #thumbs-grid{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:40px 16px;padding:calc(var(--top) + 40px) var(--right) calc(var(--bottom) + 20px) var(--left);opacity:0;transition:opacity .3s ease}
 #thumbs-grid.unblu{opacity:1}
