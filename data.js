@@ -253,6 +253,20 @@ window.DATA = {
     ]
   },
   {
+    "key": "$800-21",
+    "label": "Virginia Overton, Deluxe",
+    "Index": "800.21",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Power Station",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-21_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-22",
     "label": "Oscar Tuazon, I Can't See",
     "Index": "800.22",
@@ -517,6 +531,104 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-43_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-44",
+    "label": "Albert Camus, L'Exil et le Royaume",
+    "Index": "800.44",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Gallimard",
+    "Type": "Literature",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-44_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-50",
+    "label": "Allan Kaprow, Sweet Wall",
+    "Index": "800.50",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-50_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-51",
+    "label": "Francis Picabia, La Sante Vierge",
+    "Index": "800.51",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-51_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-52A",
+    "label": "Provoke, 1",
+    "Index": "800.52A",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-52A_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-52B",
+    "label": "Provoke, 2",
+    "Index": "800.52B",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-52B_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-52C",
+    "label": "Provoke, 3",
+    "Index": "800.52C",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-52C_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-53",
+    "label": "Daido Moriyama, A Hunter",
+    "Index": "800.53",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-53_CP_01.jpg"}
     ]
   }
   ]
