@@ -227,7 +227,7 @@ function adapt(data) {
     pauseAll();
   });
   outer.on('slideChangeTransitionEnd', () => {
-    setTimeout(() => { outerEl.classList.remove('blura', 'infoed'); }, 200);
+    setTimeout(() => { outerEl.classList.remove('blura', 'infoed'); }, 100);
     updateText();
     setURL(outer.activeIndex);
     $('#description-content').classList.remove('hideopanew');
