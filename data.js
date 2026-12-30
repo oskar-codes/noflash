@@ -158,9 +158,9 @@ window.DATA = {
     "Index": "800.10",
     "Client": "",
     "Location": "",
-    "Date": "",
-    "Initiators": "",
-    "Type": "",
+    "Date": "2017",
+    "Initiators": "Museum Brandhorst",
+    "Type": "Exhibition Catalogue",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-10_CP_01.jpg"}
@@ -172,8 +172,8 @@ window.DATA = {
     "Index": "800.14",
     "Client": "",
     "Location": "",
-    "Date": "",
-    "Initiators": "",
+    "Date": "1972",
+    "Initiators": "Yvon Lambert",
     "Type": "",
     "Status": "",
     "images": [
