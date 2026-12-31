@@ -69,8 +69,8 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
 .inner-swiper{background:#000;height:100%}
 .inner-swiper .swiper-slide{width:100%;height:100%;background:#000}
 .media-container{box-sizing:border-box;height:100%;width:100%;background:#000;transition:all .15s var(--ease)}
-/* image → image */
-.inner-swiper.blura .media-container{filter:blur(12px)}
+/* image → image: plain slide, no blur */
+
 /* one image at a time. fit-bleed = full bleed · fit-center = centred on black */
 .media-container img,.media-container video{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
 .fit-center .media-container{padding:calc(var(--top) + 40px) var(--left) calc(var(--bottom) + 40px)}
