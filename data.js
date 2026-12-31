@@ -641,10 +641,10 @@ window.DATA = {
     "Date": "1996",
     "Initiators": "Herslebs gate 10",
     "Type": "",
-    "Status": "",
+    "Status": ""/*,
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-56_CP_01.jpg"}
-    ]
+    ]*/
   },
   {
     "key": "$800-59",
