@@ -654,10 +654,38 @@ window.DATA = {
     "Location": "",
     "Date": "2014",
     "Initiators": "jrp Ringier",
-    "Type": "",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-59_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-60",
+    "label": "Philip Glass, Richard Serra",
+    "Index": "800.60",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Leo Castelli",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-60_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-62",
+    "label": "Stephen Shore, The Nature of Photographs",
+    "Index": "800.62",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-62_CP_01.jpg"}
     ]
   }
   ]
