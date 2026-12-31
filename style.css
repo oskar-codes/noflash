@@ -61,7 +61,7 @@ body.desc-open #project-paragraph.has{opacity:1;filter:blur(0)}
 body.info-open #description-container,body.info-open #counter,body.info-open #project-info{opacity:0;pointer-events:none}
 
 /* Swipers & blur transitions ---------------------------------- */
-.outer-swiper{height:100%;background:#000;transition:all .5s var(--ease)}
+.outer-swiper{height:100%;background:#000;transition:all .25s var(--ease)}
 /* project → project */
 .outer-swiper.blura{filter:blur(20px) contrast(5) saturate(1.5);transition:all .05s var(--ease)}
 /* info overlay open */
@@ -129,6 +129,7 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
 /* Mobile -------------------------------------------------------- */
 @media (max-width:820px){
   .media-container.pair{flex-direction:column}   /* one under the other on phones */
+  #project-info{display:none}   /* the name is already shown above [more] */
   body{font-size:11px;line-height:12px}
     #project-info{left:auto;right:50%;transform:translateX(50%);max-width:calc(100% - 210px);overflow:hidden;text-align:center}
   #project-title{white-space:nowrap}
