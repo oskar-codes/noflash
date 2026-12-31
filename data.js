@@ -630,6 +630,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-53_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-56",
+    "label": "Matthew Barney",
+    "Index": "800.56",
+    "Client": "",
+    "Location": "",
+    "Date": "1996",
+    "Initiators": "Herslebs gate 10",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-56_CP_01.jpg"}
+    ]
   }
   ]
 /*
