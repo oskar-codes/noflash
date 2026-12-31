@@ -645,6 +645,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-56_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-59",
+    "label": "Wade Guyton, Annual Report 2014",
+    "Index": "800.59",
+    "Client": "",
+    "Location": "",
+    "Date": "2014",
+    "Initiators": "jrp Ringier",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-59_CP_01.jpg"}
+    ]
   }
   ]
 /*
