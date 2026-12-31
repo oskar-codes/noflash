@@ -364,9 +364,9 @@ function adapt(data) {
   /* ── List table (columns: site.listColumns in data.js) ───── */
   const D = window.DATA;
   const COLS = S.listColumns || ['Label', 'Index', 'Location', 'Date', 'Initiators', 'Type'];
-  // The list shows every project that has images, a label, or "listOnly": true. Projects without a slide are not clickable.
+  // The list shows every project. Projects without images have no slide and are not clickable.
   const rank = makeRank(S.order);
-  const rows = (D.projects || D).filter(e => e.key && (e.listOnly || (e.images && e.images.length) || e.label)).map((e, n) => ({
+  const rows = (D.projects || D).filter(e => e.key).map((e, n) => ({
     idx: P.findIndex(p => p.key === e.key),          // -1 = no slide (no images)
     rank: rank(e.key, n),
     type: e.Type || '',
