@@ -577,7 +577,7 @@ window.DATA = {
   },
   {
     "key": "$800-52A",
-    "label": "Provoke, 1",
+    "label": "Provoke, Volume 1",
     "Index": "800.52A",
     "Client": "",
     "Location": "",
@@ -591,7 +591,7 @@ window.DATA = {
   },
   {
     "key": "$800-52B",
-    "label": "Provoke, 2",
+    "label": "Provoke, Volume 2",
     "Index": "800.52B",
     "Client": "",
     "Location": "",
@@ -605,7 +605,7 @@ window.DATA = {
   },
   {
     "key": "$800-52C",
-    "label": "Provoke, 3",
+    "label": "Provoke, Volume 3",
     "Index": "800.52C",
     "Client": "",
     "Location": "",
