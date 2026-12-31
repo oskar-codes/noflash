@@ -647,6 +647,20 @@ window.DATA = {
     ]*/
   },
   {
+    "key": "$800-58",
+    "label": "Michael Asher, Catalog of Deaccessions 1929-1998",
+    "Index": "800.58",
+    "Client": "",
+    "Location": "",
+    "Date": "1999",
+    "Initiators": "Museum of Modern Art New York",
+    "Type": "Artist Book",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-58_CP_01.jpg"}
+    ]
+  },
+  {
     "key": "$800-59",
     "label": "Wade Guyton, Annual Report 2014",
     "Index": "800.59",
