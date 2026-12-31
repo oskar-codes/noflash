@@ -150,12 +150,12 @@ function adapt(data) {
   const playActive = () => { const v = $('.inner-swiper.swiper-slide-active .swiper-slide-active video'); if (v) v.play().catch(() => {}); };
 
   const outer = new Swiper(outerEl, {
-    direction: 'vertical', loop: false, speed: 300,
+    direction: 'vertical', loop: false, speed: 180,
     mousewheel: { forceToAxis: true, sensitivity: 5, thresholdDelta: 25, thresholdTime: 25 },
     keyboard: { enabled: true, onlyInViewport: true },
     effect: 'fade', fadeEffect: { crossFade: false },
     allowTouchMove: IS_TOUCH,                       // swipe on touch devices only
-    breakpoints: { 820: { speed: 650 } },
+    breakpoints: { 820: { speed: 350 } },
   });
 
   const inners = innerEls.map(el => new Swiper(el, {
@@ -205,14 +205,17 @@ function adapt(data) {
     return (rest || decodeURIComponent(location.hash.slice(1))).toLowerCase();
   };
   const urlFor = i => PATH_MODE ? BASE + encodeURIComponent(P[i].slug) : '#' + P[i].slug;
+  const PANELS = ['grid', 'list', 'info'];        // overlays with their own address: #grid, #list, #info
+  const urlOf = name => PATH_MODE ? BASE + name : '#' + name;
   const setURL = i => {
+    if (PANELS.includes(slugFromURL())) return;    // an overlay owns the address
     try { history.replaceState(history.state, '', urlFor(i)); } catch (_) {}   // keep the Grid / List marker
     document.title = `${P[i].title} — ${S.name}`;
   };
   const goToURL = instant => {
     const slug = slugFromURL(), i = P.findIndex(p => p.slug === slug);
     if (i >= 0) { instant ? outer.slideTo(i, 0) : outer.slideTo(i); if (instant) { updateText(); setURL(i); } }
-    else if (slug && PATH_MODE) history.replaceState(null, '', BASE);   // unknown address → back to the root
+    else if (slug && PATH_MODE && !PANELS.includes(slug)) history.replaceState(null, '', BASE);   // unknown address → back to the root
   };
   const want = new URLSearchParams(location.search).get('project');            // legacy ?project=$key links
   const wantIdx = want ? P.findIndex(p => p.key === want) : -1;
@@ -227,7 +230,7 @@ function adapt(data) {
     pauseAll();
   });
   outer.on('slideChangeTransitionEnd', () => {
-    setTimeout(() => { outerEl.classList.remove('blura', 'infoed'); }, 100);
+    setTimeout(() => { outerEl.classList.remove('blura', 'infoed'); }, 80);
     updateText();
     setURL(outer.activeIndex);
     $('#description-content').classList.remove('hideopanew');
@@ -242,7 +245,7 @@ function adapt(data) {
     else if (e.key === 'ArrowRight') sw.slideNext();
     else if (e.key === 'Escape') {
       if (body.classList.contains('desc-open')) setDesc(false);
-      else if (openPanel) showPanel(null);
+      else if (openPanel) setPanel(null);
     }
   });
   $('#nmr').addEventListener('click', () => outer.slideTo(0));
@@ -294,23 +297,31 @@ function adapt(data) {
     outerEl.classList.toggle('infoed', !!name);    // blur + contrast on the slideshow
     body.classList.toggle('info-open', !!name);
   }
-  /* Opening a project from Grid or List adds a history step, so Back returns to that overlay */
+  /* Each overlay has its own history entry: refresh keeps it, Back returns to it */
+  function setPanel(name) {                        // opened or closed by the visitor
+    if (name) {
+      if (openPanel) history.replaceState(history.state, '', urlOf(name));
+      else {
+        history.replaceState(history.state, '', urlFor(outer.activeIndex));
+        history.pushState({ pushed: true }, '', urlOf(name));
+      }
+    } else if (history.state && history.state.pushed) return history.back();   // popstate closes it
+    else history.replaceState(null, '', urlFor(outer.activeIndex));
+    showPanel(name);
+  }
   function openFromPanel(i) {
-    try {
-      history.replaceState({ panel: openPanel }, '', urlFor(outer.activeIndex));
-      history.pushState(null, '', urlFor(i));
-    } catch (_) {}
+    history.pushState(null, '', urlFor(i));
     showPanel(null);
     outer.slideTo(i);
   }
-  addEventListener('popstate', e => {
-    const name = e.state && e.state.panel;
-    goToURL(!!name);                               // behind an overlay: switch without animation
-    showPanel(name || null);
+  addEventListener('popstate', () => {
+    const slug = slugFromURL(), name = PANELS.includes(slug) ? slug : null;
+    if (!name) goToURL(!!openPanel);               // behind an overlay: switch without animation
+    showPanel(name);
   });
-  $('#grid-trigger').addEventListener('click', () => showPanel(openPanel === 'grid' ? null : 'grid'));
-  $('#info-trigger').addEventListener('click', () => showPanel(openPanel === 'info' ? null : 'info'));
-  $('#list-trigger').addEventListener('click', () => showPanel(openPanel === 'list' ? null : 'list'));
+  $('#grid-trigger').addEventListener('click', () => setPanel(openPanel === 'grid' ? null : 'grid'));
+  $('#info-trigger').addEventListener('click', () => setPanel(openPanel === 'info' ? null : 'info'));
+  $('#list-trigger').addEventListener('click', () => setPanel(openPanel === 'list' ? null : 'list'));
 
   /* ── Type filter (Grid and List each keep their own choice) ── */
   function typeFilter(types, onChange) {
@@ -481,4 +492,6 @@ function adapt(data) {
   inners.forEach(sw => sw.on('slideChange', armHint));  // browsing images also counts as activity
   document.addEventListener('showpanel', armHint);
   hint.addEventListener('click', () => outer.slideNext());
+
+  if (PANELS.includes(slugFromURL())) showPanel(slugFromURL());   // refresh or direct link to an overlay
 })();
