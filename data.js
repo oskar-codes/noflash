@@ -829,9 +829,9 @@ window.DATA = {
     ]
   },
   {
-    "key": "$800-70",
+    "key": "$800-71",
     "label": "Ellsworth Kelly, Photographs",
-    "Index": "800.70",
+    "Index": "800.71",
     "Client": "",
     "Location": "",
     "Date": "2016",
@@ -839,7 +839,7 @@ window.DATA = {
     "Type": "Monograph",
     "Status": "",
     "images": [
-      { "date": "", "alt": "key",   "url": "images/7/800-69_CP_01.jpg"}
+      { "date": "", "alt": "key",   "url": "images/7/800-71_CP_01.jpg"}
     ]
   }
   ]
