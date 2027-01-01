@@ -635,7 +635,7 @@ window.DATA = {
   {
     "key": "$800-54",
     "label": "Provoke, Between Protest and Performance",
-    "Index": "800.5",
+    "Index": "800.54",
     "Client": "",
     "Location": "",
     "Date": "",
@@ -644,6 +644,20 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-54_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-55",
+    "label": "Tempel und Teehaus in Japan",
+    "Index": "800.55",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "Monograph",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-55_CP_01.jpg"}
     ]
   },
   {
@@ -728,6 +742,48 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-62_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-63",
+    "label": "Richard Serra, New Sculptures",
+    "Index": "800.63",
+    "Client": "",
+    "Location": "",
+    "Date": "1986",
+    "Initiators": "Akira Ikeda Gallery",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-63_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-65",
+    "label": "Allan Kaprow, Air Condition",
+    "Index": "800.65",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-65_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-66",
+    "label": "Charles Baudelaire, Le Peintre de La Vie Moderne",
+    "Index": "800.66",
+    "Client": "",
+    "Location": "",
+    "Date": "",
+    "Initiators": "Editions du Sandre",
+    "Type": "Essay",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-66_CP_01.jpg"}
     ]
   }
   ]
