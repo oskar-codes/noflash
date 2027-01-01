@@ -662,7 +662,7 @@ window.DATA = {
   },
   {
     "key": "$800-56",
-    "label": "Matthew Barney",
+    "label": "Matthew Barney, Herslebs gate 10",
     "Index": "800.56",
     "Client": "",
     "Location": "",
@@ -798,6 +798,34 @@ window.DATA = {
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-67_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-68",
+    "label": "Shinjuku 79",
+    "Index": "800.68",
+    "Client": "",
+    "Location": "",
+    "Date": "2004",
+    "Initiators": "Schaden, Cologne",
+    "Type": "",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-68_CP_01.jpg"}
+    ]
+  },
+  {
+    "key": "$800-69",
+    "label": "Pierre Soulages",
+    "Index": "800.69",
+    "Client": "",
+    "Location": "",
+    "Date": "2003",
+    "Initiators": "",
+    "Type": "Monograph",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-69_CP_01.jpg"}
     ]
   }
   ]
