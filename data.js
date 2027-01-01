@@ -827,6 +827,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-69_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-70",
+    "label": "Ellsworth Kelly, Photographs",
+    "Index": "800.70",
+    "Client": "",
+    "Location": "",
+    "Date": "2016",
+    "Initiators": "Matthew Marks Gallery",
+    "Type": "Monograph",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-69_CP_01.jpg"}
+    ]
   }
   ]
 /*
