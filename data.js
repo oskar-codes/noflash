@@ -837,6 +837,20 @@ window.DATA = {
     "Date": "2016",
     "Initiators": "Matthew Marks Gallery",
     "Type": "Monograph",
+    "Status": ""/*,
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-71_CP_01.jpg"}
+    ]*/
+  },
+  {
+    "key": "$800-72",
+    "label": "Lawrence Weiner, Regarding Inscriptions (Of a Sort)",
+    "Index": "800.72",
+    "Client": "",
+    "Location": "",
+    "Date": "1978",
+    "Initiators": "Rolf Preisig and Moved Picture New York",
+    "Type": "Artist Book",
     "Status": "",
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-71_CP_01.jpg"}
