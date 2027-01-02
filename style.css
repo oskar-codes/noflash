@@ -182,7 +182,7 @@ body.info-open #scroll-hint,body.desc-open #scroll-hint{opacity:0;pointer-events
 .list-slide{align-items:start}
 #list-grid{width:100%;padding:calc(var(--top) + 40px) var(--right) var(--bottom) var(--left);opacity:0;color:var(--panel-text-from);transition:all .3s ease}
 #list-grid.unblu{opacity:1;color:var(--panel-text)}
-.vars-table{width:100%;border-collapse:collapse}
+.vars-table{width:100%;border-collapse:collapse;table-layout:fixed}   /* widths do not depend on which rows show */
 .vars-table th,.vars-table td{text-align:left;vertical-align:top;padding:2px 16px 2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vars-table th{color:var(--muted);font-weight:400;padding-bottom:14px;cursor:pointer;user-select:none}
 .vars-table th:hover{color:#fff}
