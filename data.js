@@ -18,7 +18,7 @@ window.DATA = {
     "city": "Zurich",
     "coords": { "lat": 47.37, "lon": 8.54, "timezone": "Europe/Zurich" },
     "bio": ["NO FLASH"],
-    "clients": ["NO FLASH is a collection of rare publications spanning photography, art, music, essays, architecture, philosophy, literature and more."],
+    "clients": ["NO FLASH is a collection of rare publications spanning photography, art, music, essays, architecture, philosophy, literature and more.", "Acquisitions can be discussed upon request."],
     "contact": {
       "email": "info@noflash.com",
       "address": "Zurich 8700",
