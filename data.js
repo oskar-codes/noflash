@@ -883,6 +883,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-75_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-76",
+    "label": "On Kawara, March 3",
+    "Index": "800.76",
+    "Client": "",
+    "Location": "",
+    "Date": "1973",
+    "Initiators": "Paul Maenz",
+    "Type": "Ephemera",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-76_CP_01.jpg"}
+    ]
   }
 
   ]
