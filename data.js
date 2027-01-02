@@ -853,7 +853,7 @@ window.DATA = {
     "Type": "Artist Book",
     "Status": "",
     "images": [
-      { "date": "", "alt": "key",   "url": "images/7/800-71_CP_01.jpg"}
+      { "date": "", "alt": "key",   "url": "images/7/800-72_CP_01.jpg"}
     ]
   }
   ]
