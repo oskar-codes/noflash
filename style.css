@@ -131,9 +131,25 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
 .type-filter .no-results{flex-basis:100%;color:var(--muted)}
 .type-filter .no-results[hidden]{display:none}
 
+/* Closed layers must not exist for Safari, or it colours its bars black from them */
+.information-slide{visibility:hidden}
+.information-slide.showi{visibility:visible}
+#description-back{visibility:hidden;transition:opacity .3s ease,visibility .3s}
+body.desc-open #description-back{visibility:visible}
+
 /* Mobile -------------------------------------------------------- */
 @media (max-width:820px){
   .media-container.pair{flex-direction:column}   /* one under the other on phones */
+  /* grid: a normal scrolling page (Safari stops fixed layers at its bars) */
+  html{height:auto;min-height:100%}
+  html body.grid-open{height:auto;min-height:100lvh;overflow:visible}
+  body.grid-open .grid-slide{position:absolute;top:0;left:0;height:auto!important;min-height:100lvh;overflow:visible}
+  body.grid-open .outer-swiper{position:fixed;inset:0;visibility:hidden}
+  body.grid-open #description-mobile-grid,body.grid-open #project-paragraph,body.grid-open #scroll-hint{display:none}
+  /* iOS 26 glass bars: the page covers the whole screen and images run under the pills */
+  html,body{height:100vh;height:100lvh}
+  .inner-swiper .swiper-slide .media-container{padding:0}
+  .inner-swiper .swiper-slide .media-container img,.inner-swiper .swiper-slide .media-container video{object-fit:cover}
   #project-info{display:none}   /* the name is already shown above [more] */
   body{font-size:11px;line-height:12px}
     #project-info{left:auto;right:50%;transform:translateX(50%);max-width:calc(100% - 210px);overflow:hidden;text-align:center}
