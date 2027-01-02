@@ -897,6 +897,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-76_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-77",
+    "label": "On Kawara, 1952-1956",
+    "Index": "800.77",
+    "Client": "",
+    "Location": "",
+    "Date": "1991",
+    "Initiators": "Parco Co. Tokyo",
+    "Type": "Monograph",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-77_CP_01.jpg"}
+    ]
   }
 
   ]
