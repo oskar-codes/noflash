@@ -240,6 +240,7 @@ function adapt(data) {
 
   /* ── Left / right arrows drive the active project ────────── */
   addEventListener('keydown', e => {
+    if (e.target.matches('input') && e.key !== 'Escape') return;   // arrows move the text cursor
     const sw = inners[outer.activeIndex];
     if (e.key === 'ArrowLeft') sw.slidePrev();
     else if (e.key === 'ArrowRight') sw.slideNext();
@@ -324,15 +325,25 @@ function adapt(data) {
   $('#list-trigger').addEventListener('click', () => setPanel(openPanel === 'list' ? null : 'list'));
 
   /* ── Type filter (Grid and List each keep their own choice) ── */
-  function typeFilter(types, onChange) {
+  const fold = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();   // "zurich" finds "Zürich"
+  const searchText = e => fold(Object.entries(e).filter(([k]) => !['key', 'images', 'fit', 'listOnly', 'slug'].includes(k)).map(([, v]) => [v].flat().join(' ')).join(' '));
+  const matches = (text, query) => fold(query).split(/\s+/).every(word => text.includes(word));
+  function typeFilter(types, onChange) {          // Type buttons + search; onChange returns the number of results
     const el = document.createElement('div');
     el.className = 'type-filter';
     el.innerHTML = ['', ...[...new Set(types.filter(Boolean))].sort()]
       .map(t => `<button type="button" data-type="${t}" aria-pressed="${!t}">${t || 'All'}</button>`).join('');
+    el.insertAdjacentHTML('beforeend', '<input type="search" placeholder="Search" aria-label="Search projects"><span class="no-results" hidden>No results</span>');
+    const input = $('input', el), none = $('.no-results', el);
+    let type = '';
+    const update = () => { none.hidden = onChange(type, input.value.trim()) > 0; };
+    input.addEventListener('input', update);
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') input.blur(); });   // closes the phone keyboard
     el.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       $$('button', el).forEach(x => x.setAttribute('aria-pressed', x === b));
-      onChange(b.dataset.type);
+      type = b.dataset.type;
+      update();
     });
     return el;
   }
@@ -348,9 +359,14 @@ function adapt(data) {
     return `<button type="button" class="thumb" data-idx="${i}">${media}<span>${pr.title}</span></button>`;
   }).join('');
   const typeOf = new Map((window.DATA.projects || window.DATA).map(e => [e.key, e.Type || '']));
+  const textOf = new Map((window.DATA.projects || window.DATA).map(e => [e.key, searchText(e)]));
   const thumbEls = $$('.thumb', thumbs);
-  thumbs.prepend(typeFilter(P.map(p => typeOf.get(p.key)), type => {
-    thumbEls.forEach(b => { b.hidden = !!type && typeOf.get(P[+b.dataset.idx].key) !== type; });
+  thumbs.prepend(typeFilter(P.map(p => typeOf.get(p.key)), (type, query) => {
+    thumbEls.forEach(b => {
+      const key = P[+b.dataset.idx].key;
+      b.hidden = (!!type && typeOf.get(key) !== type) || !matches(textOf.get(key), query);
+    });
+    return thumbEls.filter(b => !b.hidden).length;
   }));
   document.addEventListener('showpanel', () => {   // files load the first time the grid is opened
     if (openPanel !== 'grid') return;
@@ -370,6 +386,7 @@ function adapt(data) {
     idx: P.findIndex(p => p.key === e.key),          // -1 = no slide (no images)
     rank: rank(e.key, n),
     type: e.Type || '',
+    text: searchText(e),
     vals: COLS.map(c => c === 'Label' ? (e.label || e.key.replace('$', '')) : (e[c] || '')),
   }));
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } };
@@ -379,9 +396,9 @@ function adapt(data) {
   defaultOrder();
   const thead = $('#vars-table thead'), tbody = $('#vars-table tbody');
   thead.innerHTML = '<tr>' + COLS.map((c, i) => `<th class="col-${c.toLowerCase()}" data-i="${i}">${c}</th>`).join('') + '</tr>';
-  let listType = '';
+  let listType = '', listQuery = '';
   function renderList() {
-    const list = rows.filter(r => !listType || r.type === listType);
+    const list = rows.filter(r => (!listType || r.type === listType) && matches(r.text, listQuery));
     if (sort.dir) list.sort((a, b) => {
       const x = a.vals[sort.col], y = b.vals[sort.col];
       if (!x) return 1; if (!y) return -1;
@@ -405,7 +422,10 @@ function adapt(data) {
     const tr = e.target.closest('tr'); if (!tr || +tr.dataset.idx < 0) return;
     openFromPanel(+tr.dataset.idx);
   });
-  $('#list-grid').prepend(typeFilter(rows.map(r => r.type), type => { listType = type; renderList(); }));
+  $('#list-grid').prepend(typeFilter(rows.map(r => r.type), (type, query) => {
+    listType = type; listQuery = query; renderList();
+    return tbody.rows.length;
+  }));
   renderList();
 
   /* ── Hover thumbnail: first image of the hovered project follows the cursor ── */
