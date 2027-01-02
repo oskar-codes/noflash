@@ -289,7 +289,6 @@ function adapt(data) {
       setTimeout(() => { if (openPanel !== prev) p.el.classList.remove('showi'); }, 300);
     }
     openPanel = name;
-    pageScroll(prev, name);
     document.dispatchEvent(new Event('showpanel'));
     if (name) {                                    // fade the new one in
       const p = panels[name];
@@ -321,23 +320,6 @@ function adapt(data) {
     if (!name) goToURL(!!openPanel);               // behind an overlay: switch without animation
     showPanel(name);
   });
-  /* Phones: the page itself scrolls Grid, List and Info, so Safari draws them behind its glass bars */
-  const panelY = {};                               // scroll position of each overlay
-  const phone = matchMedia('(max-width:820px)');
-  addEventListener('scroll', () => { if (openPanel && body.classList.contains('page-open')) panelY[openPanel] = scrollY; }, { passive: true });
-  function pageScroll(prev, name) {
-    if (!phone.matches) return;
-    const y = (name && panelY[name]) || 0, oldY = (prev && panelY[prev]) || 0;
-    Object.entries(panels).forEach(([k, p]) => p.el.classList.toggle('paged', k === name));
-    body.classList.toggle('page-open', !!name);
-    body.classList.toggle('page-grid', name === 'grid');
-    if (prev) panels[prev].el.scrollTop = oldY;    // no jump while it fades out
-    const restore = () => { if (openPanel === name) scrollTo(0, y); };
-    scrollTo(0, y);
-    requestAnimationFrame(restore);                // again, in case Safari moves the page after Back
-    setTimeout(restore, 120);
-  }
-  history.scrollRestoration = 'manual';
   $('#grid-trigger').addEventListener('click', () => setPanel(openPanel === 'grid' ? null : 'grid'));
   $('#info-trigger').addEventListener('click', () => setPanel(openPanel === 'info' ? null : 'info'));
   $('#list-trigger').addEventListener('click', () => setPanel(openPanel === 'list' ? null : 'list'));
