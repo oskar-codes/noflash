@@ -140,25 +140,13 @@ body.desc-open #description-back{visibility:visible}
 /* Mobile -------------------------------------------------------- */
 @media (max-width:820px){
   .media-container.pair{flex-direction:column}   /* one under the other on phones */
-  /* grid: a normal scrolling page (Safari stops fixed layers at its bars) */
+  /* Grid, List and Info are normal scrolling pages, so Safari draws them behind its glass bars */
   html{height:auto;min-height:100%}
-  html body.grid-open{height:auto;min-height:100lvh;overflow:visible}
-  body.grid-open .grid-slide{position:absolute;top:0;left:0;height:auto!important;min-height:100lvh;overflow:visible}
-  body.grid-open .outer-swiper{position:fixed;inset:0;visibility:hidden}
-  body.grid-open #description-mobile-grid,body.grid-open #project-paragraph,body.grid-open #scroll-hint{display:none}
-  /* iOS 26 glass bars: the page covers the whole screen and images run under the pills */
-  html,body{height:100vh;height:100lvh}
-  .inner-swiper .swiper-slide .media-container{padding:0}
-  .inner-swiper .swiper-slide .media-container img,.inner-swiper .swiper-slide .media-container video{object-fit:cover}
-  #project-info{display:none}   /* the name is already shown above [more] */
-  body{font-size:11px;line-height:12px}
-    #project-info{left:auto;right:50%;transform:translateX(50%);max-width:calc(100% - 210px);overflow:hidden;text-align:center}
-  #project-title{white-space:nowrap}
-  #description-mobile-grid{position:fixed;bottom:var(--bottom);left:var(--left);display:grid;grid-template-columns:1fr;gap:16px;width:calc(100% - var(--left) - var(--right));align-items:end;z-index:100}
-  #description-container,#counter{position:relative;bottom:auto;left:auto;right:auto;max-width:100%}
-  #counter{position:absolute;right:0;bottom:0}
-  #description-container{max-width:calc(100% - 90px)}
-  #description-rest{max-width:none;padding-bottom:13px}
+  html body.page-open{height:auto;min-height:100lvh;overflow-x:clip;overflow-y:visible}
+  body.page-open .information-slide.paged{position:absolute;top:0;left:0;height:auto!important;min-height:100lvh;overflow:visible}
+  body.page-open .outer-swiper{position:fixed;inset:0}
+  body.page-grid .outer-swiper{visibility:hidden}
+  body.page-open header,body.page-open #description-mobile-grid,body.page-open #project-paragraph,body.page-open #scroll-hint{display:none}
   /* labels hidden on touch, arrows stay as hints; the whole half-screen is tappable */
   .swiper-button-prev span,.swiper-button-next span{display:none!important}
   .information-slide{display:block;backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);transition:all .3s ease!important}
