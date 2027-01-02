@@ -869,7 +869,22 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-74_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-75",
+    "label": "On Kawara",
+    "Index": "800.75",
+    "Client": "",
+    "Location": "",
+    "Date": "1985",
+    "Initiators": "Le Consortium",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-75_CP_01.jpg"}
+    ]
   }
+
   ]
 /*
     "projects": [
