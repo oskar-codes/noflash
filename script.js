@@ -289,6 +289,7 @@ function adapt(data) {
       setTimeout(() => { if (openPanel !== prev) p.el.classList.remove('showi'); }, 300);
     }
     openPanel = name;
+    pageScrollGrid(prev, name);
     document.dispatchEvent(new Event('showpanel'));
     if (name) {                                    // fade the new one in
       const p = panels[name];
@@ -320,6 +321,16 @@ function adapt(data) {
     if (!name) goToURL(!!openPanel);               // behind an overlay: switch without animation
     showPanel(name);
   });
+  /* Phones: the page itself scrolls the grid, so Safari draws it behind its glass bars */
+  let gridY = 0;
+  function pageScrollGrid(prev, name) {
+    if (!matchMedia('(max-width:820px)').matches) return;
+    if (prev === 'grid') gridY = scrollY;
+    body.classList.toggle('grid-open', name === 'grid');
+    if (name === 'grid') scrollTo(0, gridY);
+    else if (prev === 'grid') { scrollTo(0, 0); panels.grid.el.scrollTop = gridY; }   // no jump while it fades
+  }
+  history.scrollRestoration = 'manual';
   $('#grid-trigger').addEventListener('click', () => setPanel(openPanel === 'grid' ? null : 'grid'));
   $('#info-trigger').addEventListener('click', () => setPanel(openPanel === 'info' ? null : 'info'));
   $('#list-trigger').addEventListener('click', () => setPanel(openPanel === 'list' ? null : 'list'));
