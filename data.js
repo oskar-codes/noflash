@@ -855,6 +855,20 @@ window.DATA = {
     "images": [
       { "date": "", "alt": "key",   "url": "images/7/800-72_CP_01.jpg"}
     ]
+  },
+  {
+    "key": "$800-74",
+    "label": "Lawrence Weiner, Altered to Suit",
+    "Index": "800.74",
+    "Client": "",
+    "Location": "",
+    "Date": "1988",
+    "Initiators": "Museum Haus Esters Krefeld",
+    "Type": "Exhibition Catalogue",
+    "Status": "",
+    "images": [
+      { "date": "", "alt": "key",   "url": "images/7/800-74_CP_01.jpg"}
+    ]
   }
   ]
 /*
