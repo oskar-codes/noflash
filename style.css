@@ -125,8 +125,9 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
 .type-filter button{padding:0;border:0;background:none;font:inherit;color:var(--muted);cursor:pointer}
 .type-filter button:hover,.type-filter button:focus-visible,.type-filter button[aria-pressed=true]{color:#fff}
 .thumb[hidden]{display:none}
-.type-filter input{margin-left:auto;width:180px;padding:0 0 3px;border:0;border-bottom:1px solid var(--muted);border-radius:0;background:transparent;font:inherit;color:#fff;-webkit-appearance:none;appearance:none}
-.type-filter input:focus{border-bottom-color:#fff}
+.type-filter input{margin-left:auto;width:180px;padding:0 0 3px;border:0;border-radius:0;background:transparent;font:inherit;color:#fff;-webkit-appearance:none;appearance:none}
+.type-filter input::placeholder{color:var(--muted)}
+.type-filter input::-webkit-search-cancel-button{-webkit-appearance:none;width:1em;height:1em;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M1 1l8 8M9 1L1 9' stroke='white' stroke-width='1.2'/%3E%3C/svg%3E") center/70% no-repeat}
 .type-filter .no-results{flex-basis:100%;color:var(--muted)}
 .type-filter .no-results[hidden]{display:none}
 
@@ -148,7 +149,8 @@ body.info-open #description-container,body.info-open #counter,body.info-open #pr
   #information-grid{display:block;padding-top:calc(var(--top) + 40px);min-height:100%}
   #information-bio,#information-clients,#information-contact{width:calc(100% - 40px);height:auto;padding-bottom:20px;margin-bottom:0}
   #information-clients{column-count:2}
-  .type-filter input{margin:6px 0 0;width:100%;font-size:16px;line-height:20px}   /* 16px stops iOS zooming in */
+  /* 16px stops iOS zooming in on focus; scaled down to look like the 11px filters */
+  .type-filter input{flex:none;margin:6px 0 -6px;width:calc(100% * 16 / 11);font-size:16px;line-height:20px;transform:scale(.6875);transform-origin:left top}
   #thumbs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 10px}
   #information-policies{flex-wrap:wrap}
 }
